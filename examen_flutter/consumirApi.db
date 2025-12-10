@@ -1,0 +1,659 @@
+//PERU API
+[
+  {
+    "name": {
+      "common": "Peru",
+      "official": "Republic of Peru",
+      "nativeName": {
+        "aym": {
+          "official": "Piruw Suyu",
+          "common": "Piruw"
+        },
+        "que": {
+          "official": "Piruw Ripuwlika",
+          "common": "Piruw"
+        },
+        "spa": {
+          "official": "República del Perú",
+          "common": "Perú"
+        }
+      }
+    },
+    "tld": [
+      ".pe"
+    ],
+    "cca2": "PE",
+    "ccn3": "604",
+    "cioc": "PER",
+    "independent": true,
+    "status": "officially-assigned",
+    "unMember": true,
+    "currencies": {
+      "PEN": {
+        "symbol": "S/ ",
+        "name": "Peruvian sol"
+      }
+    },
+    "idd": {
+      "root": "+5",
+      "suffixes": [
+        "1"
+      ]
+    },
+    "capital": [
+      "Lima"
+    ],
+    "altSpellings": [
+      "PE",
+      "Republic of Peru",
+      "República del Perú"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": {
+      "aym": "Aymara",
+      "que": "Quechua",
+      "spa": "Spanish"
+    },
+    "latlng": [-10, -76],
+    "landlocked": false,
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "area": 1285216,
+    "demonyms": {
+      "eng": {
+        "f": "Peruvian",
+        "m": "Peruvian"
+      },
+      "fra": {
+        "f": "Péruvienne",
+        "m": "Péruvien"
+      }
+    },
+    "cca3": "PER",
+    "translations": {
+      "ara": {
+        "official": "جمهورية بيرو",
+        "common": "بيرو"
+      },
+      "bre": {
+        "official": "Republik Perou",
+        "common": "Perou"
+      },
+      "ces": {
+        "official": "Peruánská republika",
+        "common": "Peru"
+      },
+      "cym": {
+        "official": "Republic of Peru",
+        "common": "Peru"
+      },
+      "deu": {
+        "official": "Republik Peru",
+        "common": "Peru"
+      },
+      "est": {
+        "official": "Peruu Vabariik",
+        "common": "Peruu"
+      },
+      "fin": {
+        "official": "Perun tasavalta",
+        "common": "Peru"
+      },
+      "fra": {
+        "official": "République du Pérou",
+        "common": "Pérou"
+      },
+      "hrv": {
+        "official": "Republika Peru",
+        "common": "Peru"
+      },
+      "hun": {
+        "official": "Perui Köztársaság",
+        "common": "Peru"
+      },
+      "ind": {
+        "official": "Republik Peru",
+        "common": "Peru"
+      },
+      "ita": {
+        "official": "Repubblica del Perù",
+        "common": "Perù"
+      },
+      "jpn": {
+        "official": "ペルー共和国",
+        "common": "ペルー"
+      },
+      "kor": {
+        "official": "페루 공화국",
+        "common": "페루"
+      },
+      "nld": {
+        "official": "Republiek Peru",
+        "common": "Peru"
+      },
+      "per": {
+        "official": "جمهوری پرو",
+        "common": "پرو"
+      },
+      "pol": {
+        "official": "Republika Peru",
+        "common": "Peru"
+      },
+      "por": {
+        "official": "República do Peru",
+        "common": "Perú"
+      },
+      "rus": {
+        "official": "Республика Перу",
+        "common": "Перу"
+      },
+      "slk": {
+        "official": "Peruánska republika",
+        "common": "Peru"
+      },
+      "spa": {
+        "official": "República de Perú",
+        "common": "Perú"
+      },
+      "srp": {
+        "official": "Република Перу",
+        "common": "Перу"
+      },
+      "swe": {
+        "official": "Republiken Peru",
+        "common": "Peru"
+      },
+      "tur": {
+        "official": "Peru Cumhuriyeti",
+        "common": "Peru"
+      },
+      "urd": {
+        "official": "جمہوریہ پیرو",
+        "common": "پیرو"
+      },
+      "zho": {
+        "official": "秘鲁共和国",
+        "common": "秘鲁"
+      }
+    },
+    "flag": "🇵🇪",
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/uDWEUaXNcZTng1fP6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/288247"
+    },
+    "population": 34350244,
+    "gini": {
+      "2019": 41.5
+    },
+    "fifa": "PER",
+    "car": {
+      "signs": [
+        "PE"
+      ],
+      "side": "right"
+    },
+    "timezones": [
+      "UTC-05:00"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/pe.png",
+      "svg": "https://flagcdn.com/pe.svg",
+      "alt": "The flag of Peru is composed of three equal vertical bands of red, white and red, with the national emblem centered in the white band."
+    },
+    "coatOfArms": {
+      "png": "https://mainfacts.com/media/images/coats_of_arms/pe.png",
+      "svg": "https://mainfacts.com/media/images/coats_of_arms/pe.svg"
+    },
+    "startOfWeek": "monday",
+    "capitalInfo": {
+      "latlng": [-12.05, -77.05]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    }
+  }
+]
+
+//CHILE API
+[
+  {
+    "name": {
+      "common": "Chile",
+      "official": "Republic of Chile",
+      "nativeName": {
+        "spa": {
+          "official": "República de Chile",
+          "common": "Chile"
+        }
+      }
+    },
+    "tld": [
+      ".cl"
+    ],
+    "cca2": "CL",
+    "ccn3": "152",
+    "cioc": "CHI",
+    "independent": true,
+    "status": "officially-assigned",
+    "unMember": true,
+    "currencies": {
+      "CLP": {
+        "symbol": "$",
+        "name": "Chilean peso"
+      }
+    },
+    "idd": {
+      "root": "+5",
+      "suffixes": [
+        "6"
+      ]
+    },
+    "capital": [
+      "Santiago"
+    ],
+    "altSpellings": [
+      "CL",
+      "Republic of Chile",
+      "República de Chile"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": {
+      "spa": "Spanish"
+    },
+    "latlng": [-30, -71],
+    "landlocked": false,
+    "borders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "area": 756102,
+    "demonyms": {
+      "eng": {
+        "f": "Chilean",
+        "m": "Chilean"
+      },
+      "fra": {
+        "f": "Chilienne",
+        "m": "Chilien"
+      }
+    },
+    "cca3": "CHL",
+    "translations": {
+      "ara": {
+        "official": "جمهورية تشيلي",
+        "common": "تشيلي"
+      },
+      "bre": {
+        "official": "Republik Chile",
+        "common": "Chile"
+      },
+      "ces": {
+        "official": "Chilská republika",
+        "common": "Chile"
+      },
+      "cym": {
+        "official": "Gweriniaeth Chile",
+        "common": "Chile"
+      },
+      "deu": {
+        "official": "Republik Chile",
+        "common": "Chile"
+      },
+      "est": {
+        "official": "Tšiili Vabariik",
+        "common": "Tšiili"
+      },
+      "fin": {
+        "official": "Chilen tasavalta",
+        "common": "Chile"
+      },
+      "fra": {
+        "official": "République du Chili",
+        "common": "Chili"
+      },
+      "hrv": {
+        "official": "Republika Čile",
+        "common": "Čile"
+      },
+      "hun": {
+        "official": "Chilei Köztársaság",
+        "common": "Chile"
+      },
+      "ind": {
+        "official": "Republik Chili",
+        "common": "Chili"
+      },
+      "ita": {
+        "official": "Repubblica del Cile",
+        "common": "Cile"
+      },
+      "jpn": {
+        "official": "チリ共和国",
+        "common": "チリ"
+      },
+      "kor": {
+        "official": "칠레 공화국",
+        "common": "칠레"
+      },
+      "nld": {
+        "official": "Republiek Chili",
+        "common": "Chili"
+      },
+      "per": {
+        "official": "جمهوری شیلی",
+        "common": "شیلی"
+      },
+      "pol": {
+        "official": "Republika Chile",
+        "common": "Chile"
+      },
+      "por": {
+        "official": "República do Chile",
+        "common": "Chile"
+      },
+      "rus": {
+        "official": "Республика Чили",
+        "common": "Чили"
+      },
+      "slk": {
+        "official": "Čílska republika",
+        "common": "Čile"
+      },
+      "spa": {
+        "official": "República de Chile",
+        "common": "Chile"
+      },
+      "srp": {
+        "official": "Република Чиле",
+        "common": "Чиле"
+      },
+      "swe": {
+        "official": "Republiken Chile",
+        "common": "Chile"
+      },
+      "tur": {
+        "official": "Şili Cumhuriyeti",
+        "common": "Şili"
+      },
+      "urd": {
+        "official": "جمہوریہ چلی",
+        "common": "چلی"
+      },
+      "zho": {
+        "official": "智利共和国",
+        "common": "智利"
+      }
+    },
+    "flag": "🇨🇱",
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/XboxyNHh2fAjCPNn9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/167454"
+    },
+    "population": 20206953,
+    "gini": {
+      "2017": 44.4
+    },
+    "fifa": "CHI",
+    "car": {
+      "signs": [
+        "RCH"
+      ],
+      "side": "right"
+    },
+    "timezones": [
+      "UTC-06:00",
+      "UTC-04:00"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/cl.png",
+      "svg": "https://flagcdn.com/cl.svg",
+      "alt": "The flag of Chile is composed of two equal horizontal bands of white and red, with a blue square of the same height as the white band superimposed in the canton. A white five-pointed star is centered in the blue square."
+    },
+    "coatOfArms": {
+      "png": "https://mainfacts.com/media/images/coats_of_arms/cl.png",
+      "svg": "https://mainfacts.com/media/images/coats_of_arms/cl.svg"
+    },
+    "startOfWeek": "monday",
+    "capitalInfo": {
+      "latlng": [-33.45, -70.67]
+    },
+    "postalCode": {
+      "format": "#######",
+      "regex": "^(\\d{7})$"
+    }
+  }
+]
+//Argentina API[
+  {
+    "name": {
+      "common": "Argentina",
+      "official": "Argentine Republic",
+      "nativeName": {
+        "grn": {
+          "official": "Argentine Republic",
+          "common": "Argentina"
+        },
+        "spa": {
+          "official": "República Argentina",
+          "common": "Argentina"
+        }
+      }
+    },
+    "tld": [
+      ".ar"
+    ],
+    "cca2": "AR",
+    "ccn3": "032",
+    "cioc": "ARG",
+    "independent": true,
+    "status": "officially-assigned",
+    "unMember": true,
+    "currencies": {
+      "ARS": {
+        "symbol": "$",
+        "name": "Argentine peso"
+      }
+    },
+    "idd": {
+      "root": "+5",
+      "suffixes": [
+        "4"
+      ]
+    },
+    "capital": [
+      "Buenos Aires"
+    ],
+    "altSpellings": [
+      "AR",
+      "Argentine Republic",
+      "República Argentina"
+    ],
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": {
+      "grn": "Guaraní",
+      "spa": "Spanish"
+    },
+    "latlng": [-34, -64],
+    "landlocked": false,
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "area": 2780400,
+    "demonyms": {
+      "eng": {
+        "f": "Argentine",
+        "m": "Argentine"
+      },
+      "fra": {
+        "f": "Argentine",
+        "m": "Argentin"
+      }
+    },
+    "cca3": "ARG",
+    "translations": {
+      "ara": {
+        "official": "جمهورية الأرجنتين",
+        "common": "الأرجنتين"
+      },
+      "bre": {
+        "official": "Republik Arc'hantina",
+        "common": "Arc'hantina"
+      },
+      "ces": {
+        "official": "Argentinská republika",
+        "common": "Argentina"
+      },
+      "cym": {
+        "official": "Gweriniaeth yr Ariannin",
+        "common": "Ariannin"
+      },
+      "deu": {
+        "official": "Argentinische Republik",
+        "common": "Argentinien"
+      },
+      "est": {
+        "official": "Argentina Vabariik",
+        "common": "Argentina"
+      },
+      "fin": {
+        "official": "Argentiinan tasavalta",
+        "common": "Argentiina"
+      },
+      "fra": {
+        "official": "République argentine",
+        "common": "Argentine"
+      },
+      "hrv": {
+        "official": "Argentinski Republika",
+        "common": "Argentina"
+      },
+      "hun": {
+        "official": "Argentin Köztársaság",
+        "common": "Argentína"
+      },
+      "ind": {
+        "official": "Republik Argentina",
+        "common": "Argentina"
+      },
+      "ita": {
+        "official": "Repubblica Argentina",
+        "common": "Argentina"
+      },
+      "jpn": {
+        "official": "アルゼンチン共和国",
+        "common": "アルゼンチン"
+      },
+      "kor": {
+        "official": "아르헨티나 공화국",
+        "common": "아르헨티나"
+      },
+      "nld": {
+        "official": "Argentijnse Republiek",
+        "common": "Argentinië"
+      },
+      "per": {
+        "official": "جمهوری آرژانتین",
+        "common": "آرژانتین"
+      },
+      "pol": {
+        "official": "Republika Argentyńska",
+        "common": "Argentyna"
+      },
+      "por": {
+        "official": "República Argentina",
+        "common": "Argentina"
+      },
+      "rus": {
+        "official": "Аргентинская Республика",
+        "common": "Аргентина"
+      },
+      "slk": {
+        "official": "Argentínska republika",
+        "common": "Argentína"
+      },
+      "spa": {
+        "official": "República Argentina",
+        "common": "Argentina"
+      },
+      "srp": {
+        "official": "Аргентинска Република",
+        "common": "Аргентина"
+      },
+      "swe": {
+        "official": "Republiken Argentina",
+        "common": "Argentina"
+      },
+      "tur": {
+        "official": "Arjantin Cumhuriyeti",
+        "common": "Arjantin"
+      },
+      "urd": {
+        "official": "جمہوریہ ارجنٹائن",
+        "common": "ارجنٹائن"
+      },
+      "zho": {
+        "official": "阿根廷共和国",
+        "common": "阿根廷"
+      }
+    },
+    "flag": "🇦🇷",
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Z9DXNxhf2o93kvyc6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/286393"
+    },
+    "population": 46735004,
+    "gini": {
+      "2019": 42.9
+    },
+    "fifa": "ARG",
+    "car": {
+      "signs": [
+        "RA"
+      ],
+      "side": "right"
+    },
+    "timezones": [
+      "UTC-03:00"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "flags": {
+      "png": "https://flagcdn.com/w320/ar.png",
+      "svg": "https://flagcdn.com/ar.svg",
+      "alt": "The flag of Argentina features three equal horizontal bands of light blue, white and light blue. A brown-edged golden sun is centered in the white band."
+    },
+    "coatOfArms": {
+      "png": "https://mainfacts.com/media/images/coats_of_arms/ar.png",
+      "svg": "https://mainfacts.com/media/images/coats_of_arms/ar.svg"
+    },
+    "startOfWeek": "monday",
+    "capitalInfo": {
+      "latlng": [-34.58, -58.67]
+    },
+    "postalCode": {
+      "format": "@####@@@",
+      "regex": "^([A-Z]\\d{4}[A-Z]{3})$"
+    }
+  }
+]

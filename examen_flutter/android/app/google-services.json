@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797924955116",
+    "project_id": "country-6da2f",
+    "storage_bucket": "country-6da2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797924955116:android:b26d06acc236e8bdd9e6c9",
+        "android_client_info": {
+          "package_name": "com.example.examen_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXNG2ZVW8cROi0ZtWbx5IeDsU_QG9WESA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
